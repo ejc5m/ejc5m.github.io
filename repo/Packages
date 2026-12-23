@@ -1,0 +1,73 @@
+Package: ai.akemi.appsyncunified
+Version: 116.2
+Architecture: iphoneos-arm
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.2_iphoneos-arm.deb
+Size: 78580
+MD5sum: 4ecec5319346560a6355ccafd7f9826d
+SHA1: ee8fdded08ef778c625180d81fbe74a97988dba0
+SHA256: cd700c91f746cf3a58ac534d43d4ff8278ffb9b92683456649bbba431adfe76e
+Section: Tweaks
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Homepage: https://cydia.akemi.ai/
+Installed-Size: 636
+Name: AppSync Unified
+Provides: appsync, net.angelxwind.appsyncunified
+
+Package: uk.invoxiplaygames.checkmatestore
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Depends: mobilesubstrate, firmware (>= 2.0)
+Filename: debs/checkmatestore-1.2.deb
+Size: 5200
+MD5sum: 5245fc6431aadd77110a226b8f0d9ee8
+SHA1: 1330e7a5c051c6dfbff558184de78accecb19032
+SHA256: 0863fee434c9a1aed89696655b4075aa3edde2b2ad3ee2a0e99a99428c17ffe3
+Section: Tweaks
+Description: Disable capability limits in the App Store.
+Author: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Depiction: http://cydia.invoxiplaygames.uk/dp/checkmatestore.php
+Installed-Size: 164
+Name: Checkmate, Store!
+
+Package: com.victorlobe.appstorefix
+Version: 3.1.2
+Architecture: iphoneos-arm
+Maintainer: Victor <contact@victorlobe.me>
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.skyglow.itunesstorex, net.nekokawa.appstorefix
+Filename: debs/com.victorlobe.appstorefix_3.1.2_iphoneos-arm.deb
+Size: 110712
+MD5sum: db0620398133db1fb99b6c8f106aa314
+SHA1: e5d41d400f55069ceee497ebfde86ca97b56097b
+SHA256: 798f8125cbe840539103c9142e124a5d4c5a723166bf8089d2de4e0d798e79f1
+Section: Tweaks
+Description: Fixes the App Store, iTunes Store, iBooks and Podcasts on iOS 3,5 and 6!
+Author: Victor <contact@victorlobe.me>
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.appstorefix
+Icon: file:///Library/Application%20Support/com.victorlobe.appstorefix/icon.png
+Installed-Size: 204
+Name: AppStoreFix
+
+Package: net.nekokawa.storeloginfix
+Version: 0.0.4-1+debug
+Architecture: iphoneos-arm
+Maintainer: nekokawa
+Depends: mobilesubstrate (>= 0.9.5000), firmware (<= 5.1.1)
+Filename: debs/net.nekokawa.storeloginfix_0.0.4-1+debug_iphoneos-arm.deb
+Size: 8762
+MD5sum: 61b5d30f7efe2ef5f217723ee3cfdcc9
+SHA1: ba32d0f4cb3e3cf9be15a5aec97be34f15ad50aa
+SHA256: f71f89f7e372ff20d06b15d0fac5ade1fcfd55d1eac6c228d559408cc9d830d3
+Section: Tweaks
+Description: Fix login the AppStore for iOS 5 and older
+Author: nekokawa
+Installed-Size: 124
+Name: StoreLoginFix
+
