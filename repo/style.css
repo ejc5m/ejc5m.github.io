@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: clamp(1rem, 0.45vw + 0.85rem, 1.75rem);
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial;
+    background-color: #0a0d0f;
+    display: flex;
+    min-height: 100vh;
+    padding: 1.25rem;
+}
+
+.card {
+    background-color: #161b22;
+    min-height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    padding: 2.25rem 1.75rem;
+    border-radius: 10px;
+    border: 1px solid #8e959e;
+    color: #f0f6fc;
+    width: 100%;
+}
+
+.center-wrapper {
+    margin: auto auto;
+    display: flex;
+    flex-direction: column;
+    max-width: 28rem;
+    position: relative;
+}
+
+.header-text {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.repo-icon {
+    height: 3rem;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+.main-text {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.add-to-cydia-button {
+    background-color: #ea580c;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 8px;
+    align-self: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.add-to-cydia-text {
+    text-align: center;
+}
+
+.cydia-icon {
+    height: 3rem;
+}
+
+.add-to-cydia-button:hover {
+    background-color: #B14209;
+}
+
+a.cydia-link,
+a.cydia-link:visited,
+a.cydia-link:hover,
+a.cydia-link:active {
+    text-decoration: none;
+    color: #ffffff
+}
+
+
+
+.tweak-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 1.25rem;
+}
