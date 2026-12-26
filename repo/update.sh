@@ -1,4 +1,7 @@
 #!/bin/bash
 dpkg-scanpackages -m debs > Packages
-rm Packages.bz2
+python extract_icons.py
+rm -f Packages.bz2
+rm -f Packages.gz
 bzip2 -k Packages
+gzip -k Packages
