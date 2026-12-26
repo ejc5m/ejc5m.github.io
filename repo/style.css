@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    -webkit-box-sizing: border-box;
 }
 
 html {
@@ -20,13 +21,20 @@ body {
     min-height: fit-content;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
     align-items: center;
     padding: 2.25rem 1.75rem;
     border-radius: 10px;
     border: 1px solid #8e959e;
     color: #f0f6fc;
     width: 100%;
+}
+
+.card > * {
+    margin-bottom: 1rem;
+}
+
+.card > *:last-child {
+    margin-bottom: 0;
 }
 
 .center-wrapper {
@@ -55,16 +63,22 @@ body {
 
 .add-to-cydia-button {
     background-color: #ea580c;
-    width: fit-content;
     padding: 10px;
     border-radius: 8px;
-    align-self: center;
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: 600;
+    margin-left: auto;
+    margin-right: auto;
+    /* Legacy Flexbox */
+    display: -webkit-box;
+    -webkit-box-align: center;
+    -webkit-box-pack: center;
+    /* Modern Flexbox */
+    width: fit-content;
+    align-self: center;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
 }
 
 .add-to-cydia-text {
@@ -73,6 +87,7 @@ body {
 
 .cydia-icon {
     height: 3rem;
+    margin-right: 0.5rem;
 }
 
 .add-to-cydia-button:hover {
